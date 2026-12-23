@@ -1,3 +1,5 @@
+WARNING 100% AI CODED
+
 NOFuelTime 1.4.1
 Flight time left on fuel, for Nuclear Option 0.35
 
