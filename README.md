@@ -3,7 +3,7 @@ WARNING 100% AI CODED
 NOFuelTime 1.4.1
 Flight time left on fuel, for Nuclear Option 0.35
 
-Displays Fuel Time based on current consumption and total distance travelled in KM or Mi on current flight (resets when swapping aircarft)
+Displays Fuel Time based on current consumption and total distance travelled in KM or Mi on current flight (resets when swapping aircraft)
 
 WHAT IT DOES
 Shows how long your fuel will last, just under the fuel gauge on the HUD.
